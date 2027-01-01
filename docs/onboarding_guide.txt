@@ -1,0 +1,15 @@
+Engineering Onboarding Guide
+
+1. Local Development Setup
+- Required Python version: 3.11 or newer.
+- Use uv to create virtual environments and manage dependencies.
+- Never commit .env files or local database files to Git.
+
+2. Code Review Workflow
+- Every pull request requires at least one approval from a teammate.
+- Run the test suite locally before requesting review.
+- Keep pull requests small and focused on a single feature or bug fix.
+
+3. Release Schedule
+- Production deployments happen every Tuesday and Thursday at 10:00 AM.
+- Hotfixes for critical security or payment bugs can be deployed anytime after manager sign-off.
